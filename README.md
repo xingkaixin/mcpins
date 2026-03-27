@@ -1,5 +1,7 @@
 # mcpins
 
+![MCPins](public/icon-128.png)
+
 `mcpins` 是一个面向 MCP Inspector 的 Chrome 扩展，用来保存、管理和回填常用连接配置。
 
 当前版本基于 Chrome Side Panel：点击扩展按钮后，会在浏览器右侧打开侧栏；在 `http://localhost:6274/*` 页面上，可以把书签内容直接 `Load` 到 Inspector 表单中。
