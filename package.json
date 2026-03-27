@@ -1,0 +1,28 @@
+{
+  "name": "mcpins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "prepare": "wxt prepare",
+    "typecheck": "tsc --noEmit",
+    "icons": "mkdir -p public && sips -z 16 16 logo.png --out public/icon-16.png && sips -z 32 32 logo.png --out public/icon-32.png && sips -z 48 48 logo.png --out public/icon-48.png && sips -z 128 128 logo.png --out public/icon-128.png"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/chrome": "^0.1.24",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@wxt-dev/module-react": "^1.1.3",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "wxt": "^0.20.7"
+  }
+}
